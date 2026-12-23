@@ -19,8 +19,8 @@ class Solution {
         int count = 0;
         for(int i=0; i<n; i++) {
             if(i==0) {
-                sum_even = pfOdd[n-1] - pfOdd[i];
-                sum_odd = pfEven[n-1] - pfEven[i];
+                sum_even = pfOdd[n-1];
+                sum_odd = pfEven[n-1] - nums[i];
             } else {
                 sum_even = pfEven[i-1] + pfOdd[n-1] - pfOdd[i];
                 sum_odd = pfOdd[i-1] + pfEven[n-1] - pfEven[i];
